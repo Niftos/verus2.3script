@@ -22,8 +22,8 @@ fi
 cd ~/ccminer
 
 GITHUB_RELEASE_JSON=$(curl --silent "https://api.github.com/repos/Oink70/CCminer-ARM-optimized/releases?per_page=1" | jq -c '[.[] | del (.body)]')
-GITHUB_DOWNLOAD_URL="https://github.com/Oink70/ccminer-verus/releases/download/v3.8.3a-CPU_verushash2.3/ccminer_Linux-ARM64"
-GITHUB_DOWNLOAD_NAME="ccminer_Linux-ARM64"
+GITHUB_DOWNLOAD_URL="https://github.com/Oink70/ccminer-verus/releases/download/v3.8.4-vh2.3-oink/ccminer_Linux-ARM64-Ubuntu22"
+GITHUB_DOWNLOAD_NAME="ccminer_Linux-ARM64-Ubuntu22"
 
 echo "Downloading latest release: $GITHUB_DOWNLOAD_NAME"
 
